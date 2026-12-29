@@ -38,3 +38,11 @@ docs/
 
 # Great Expectations project folder: generated from data/quality/suites.py on each run
 data/quality/gx/
+
+.env
+.env.*
+node_modules/
+.venv/
+venv/
+*.safetensors
+*.pt
